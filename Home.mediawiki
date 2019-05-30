@@ -1,10 +1,12 @@
 Checkout the selfoss webpage for further information: http://selfoss.aditu.de
 
-* Visit our support forum on [http://selfoss.aditu.de/forum] for further questions
-* [[Installing selfoss on the Raspberry Pi]]
-* [[nginx configuration]] (Apache replacement)
-* [[lighttpd configuration]] (Apache replacement)
-* [[Restful API for Apps or any other external access]]
-* [http://selfoss.aditu.de/forum/index.php?id=2 FAQ and Troubleshooting]
-* [[Global look & feel : improvements & suggestions]]
-* [[Google Reader design]]
+## Useful tricks
+
+### Batch edit a single field value of all erroring sources
+```js
+var newValue = "//td[@class='gl2m']/div[last()]";
+var fieldName = "timestampselector";
+
+Array.from(document.querySelectorAll('.source.error input[name='+fieldName+']')).forEach(function(i){ i.setAttribute('value', newvalue); })
+Array.from(document.querySelectorAll('.source.error button.source-save')).forEach(function(i){ i.click(); })
+```

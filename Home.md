@@ -8,6 +8,6 @@ Checkout the selfoss webpage for further information: http://selfoss.aditu.de
 var newValue = "//td[@class='gl2m']/div[last()]";
 var fieldName = "timestampselector";
 
-Array.from(document.querySelectorAll('.source.error input[name='+fieldName+']')).forEach(function(i){ i.setAttribute('value', newvalue); })
+Array.from(document.querySelectorAll('.source.error input[name='+fieldName+']')).forEach(function(i){ i.setAttribute('value', newValue); })
 Array.from(document.querySelectorAll('.source.error button.source-save')).forEach(function(i){ i.click(); })
 ```

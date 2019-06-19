@@ -15,5 +15,5 @@ Array.from(document.querySelectorAll('.source.error button.source-save')).forEac
 ### Update DB after commit ([3df055b](https://github.com/tuur29/selfoss/commit/3df055b183d3e1812d3138906acbf27e6806b69b))
 ```sql
 UPDATE `sources` SET `spout`='spouts\\\parse\\\xpath' WHERE `spout` LIKE "%parsehtml%";
-UPDATE `sources` SET `spout`='spouts\\\parse\\\regex' WHERE `spout` LIKE "%parseregex%";
+UPDATE `sources` SET `spout`='spouts\\\parse\\\\regex' WHERE `spout` LIKE "%parseregex%";
 ```
